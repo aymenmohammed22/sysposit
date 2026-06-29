@@ -1,0 +1,15 @@
+# 1. أولاً، جلب كل التغييرات من المستودع البعيد
+git fetch --all
+
+# 2. عرض الفروع البعيدة للتأكد
+git branch -r
+
+# 3. دمج التغييرات البعيدة مع السماح بالتاريخ غير المرتبط
+git pull origin main --allow-unrelated-histories
+
+# 4. إذا كان هناك تعارضات، قم بحلها ثم:
+git add .
+git commit -m "دمج التغييرات من البعيد"
+
+# 5. الآن ارفع
+git push origin main
